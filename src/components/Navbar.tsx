@@ -39,7 +39,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isDark, onToggleTheme }) => {
               Nicolás López Olivas
             </span>
             <span className="text-[10px] text-slate-500 dark:text-slate-400 font-semibold">
-              CEO & Founder en Nodux
+              Founder en Nodux
             </span>
           </div>
         </a>

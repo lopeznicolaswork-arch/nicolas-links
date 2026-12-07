@@ -13,10 +13,10 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 'aiesec',
     category: 'Negociación Internacional',
-    badgeMetric: '91.85% KPI',
+    badgeMetric: 'Congreso Nacional',
     title: 'AIESEC en Perú',
     description:
-      'Chief Delegate en Congreso Nacional y Strategy Member OGTa; gestión de alianzas y negociaciones institucionales con comités de Reino Unido, India y Egipto.',
+      'Chief Delegate en Congreso Nacional Momentum 2026 y Strategy Member OGTa; articulación de alianzas B2B y negociación internacional.',
     themeColor: 'indigo',
   },
   {

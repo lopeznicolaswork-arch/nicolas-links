@@ -16,30 +16,40 @@ export const Footer: React.FC = () => {
           “En el mercado B2B nadie compra código por sí solo; las empresas compran certeza operativa, reducción de costos en su estado de resultados y un equipo capaz de responder cuando la operación apremia.”
         </blockquote>
         <p className="text-xs text-blue-700 dark:text-sky-400 font-bold font-mono">
-          — Nicolás López Olivas, CEO en Nodux
+          — Nicolás López Olivas, Founder en Nodux
         </p>
       </div>
 
       <div className="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
         <div className="flex flex-wrap items-center gap-4">
           <a
-            href={profileData.links.noduxWeb}
+            href={profileData.links.sillonVivoDemo}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sounds.playPop()}
             className="hover:text-blue-600 dark:hover:text-sky-400 text-slate-700 dark:text-slate-300 font-semibold transition-colors"
           >
-            Web Oficial Nodux
+            Sillón Vivo V4
           </a>
           <span>·</span>
           <a
-            href={profileData.links.commercialOS}
+            href={profileData.links.valorizaDemo}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sounds.playPop()}
-            className="hover:text-purple-600 dark:hover:text-purple-400 text-slate-700 dark:text-slate-300 font-semibold transition-colors"
+            className="hover:text-emerald-600 dark:hover:text-emerald-400 text-slate-700 dark:text-slate-300 font-semibold transition-colors"
           >
-            Commercial OS
+            Nodux Valoriza
+          </a>
+          <span>·</span>
+          <a
+            href={profileData.links.suneduDemo}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => sounds.playPop()}
+            className="hover:text-indigo-600 dark:hover:text-indigo-400 text-slate-700 dark:text-slate-300 font-semibold transition-colors"
+          >
+            SUNEDU Suite V3.2
           </a>
           <span>·</span>
           <a

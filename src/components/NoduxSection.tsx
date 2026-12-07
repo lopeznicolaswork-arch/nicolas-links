@@ -5,18 +5,18 @@ import { noduxTabsData } from '../data/nodux';
 import { sounds } from '../utils/sound';
 
 export const NoduxSection: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'crm' | 'suites' | 'portafolio' | 'consultoria'>('crm');
+  const [activeTab, setActiveTab] = useState<'demos' | 'motores' | 'consultoria' | 'operacion'>('demos');
 
   const tabs = [
-    { id: 'crm', label: 'Commercial OS (CRM B2B)', icon: <Briefcase className="w-3.5 h-3.5" /> },
-    { id: 'suites', label: 'PhyData AI & Calidad de Datos', icon: <Database className="w-3.5 h-3.5" /> },
-    { id: 'portafolio', label: 'Plataformas Desplegadas (4)', icon: <Layers className="w-3.5 h-3.5" /> },
-    { id: 'consultoria', label: 'Preventa B2B & Auditoría ROI', icon: <FileCheck className="w-3.5 h-3.5" /> },
+    { id: 'demos', label: 'Demos en Vivo (4)', icon: <Layers className="w-3.5 h-3.5" /> },
+    { id: 'motores', label: '3 Motores Nodux', icon: <Briefcase className="w-3.5 h-3.5" /> },
+    { id: 'consultoria', label: 'Preventa & BPMN', icon: <FileCheck className="w-3.5 h-3.5" /> },
+    { id: 'operacion', label: 'Infraestructura Privada', icon: <Database className="w-3.5 h-3.5" /> },
   ];
 
-  const currentTabData = noduxTabsData.find((t) => t.id === activeTab) || noduxTabsData[3];
+  const currentTabData = noduxTabsData.find((t) => t.id === activeTab) || noduxTabsData[0];
 
-  const handleTabChange = (tabId: 'crm' | 'suites' | 'portafolio' | 'consultoria') => {
+  const handleTabChange = (tabId: 'demos' | 'motores' | 'consultoria' | 'operacion') => {
     sounds.playPop();
     setActiveTab(tabId);
   };
@@ -37,15 +37,15 @@ export const NoduxSection: React.FC = () => {
               <div className="flex flex-wrap items-center gap-2">
                 <h2 className="text-2xl font-black text-slate-900 dark:text-white">NODUX</h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-blue-950/80 text-blue-800 dark:text-blue-300 border border-blue-300 dark:border-blue-700/60 uppercase tracking-wider font-mono">
-                  CEO & Co-Founder
+                  Founder
                 </span>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700/60 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  En Operación
+                  Preventa &amp; Pilotos Activos
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 max-w-2xl leading-relaxed">
-                “Soluciones que se adaptan a ti, tecnología que transforma.” — Consultoría de operaciones, ingeniería de datos y desarrollo de software B2B en producción.
+                Software operativo y pilotos de IA que tu equipo sí adopta. Diagnóstico de procesos, prototipos navegables en 48–72 h y ejecución orientada a retorno medible.
               </p>
             </div>
           </div>
@@ -70,7 +70,7 @@ export const NoduxSection: React.FC = () => {
               return (
                 <button
                   key={tab.id}
-                  onClick={() => handleTabChange(tab.id as 'crm' | 'suites' | 'portafolio' | 'consultoria')}
+                  onClick={() => handleTabChange(tab.id as 'demos' | 'motores' | 'consultoria' | 'operacion')}
                   className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                     isActive
                       ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30'

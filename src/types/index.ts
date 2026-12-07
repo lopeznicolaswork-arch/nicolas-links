@@ -18,7 +18,9 @@ export interface Profile {
   status: string;
   links: {
     noduxWeb: string;
-    commercialOS: string;
+    sillonVivoDemo: string;
+    valorizaDemo: string;
+    suneduDemo: string;
     kiroDemo: string;
     linkedin: string;
     whatsapp: string;

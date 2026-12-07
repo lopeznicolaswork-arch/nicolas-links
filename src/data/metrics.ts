@@ -4,7 +4,7 @@ export const metricsData: Metric[] = [
   {
     id: 'hp',
     value: '10/10',
-    label: '1.er Puesto HP',
+    label: 'Puntaje Perfecto HP',
     subtext: 'Challenge #AIforImpact',
     accent: 'blue',
   },

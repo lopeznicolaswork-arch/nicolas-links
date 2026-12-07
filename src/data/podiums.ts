@@ -16,14 +16,14 @@ export const podiumsData: Podium[] = [
   },
   {
     id: 'hp-impact',
-    place: '🥇 1.ER PUESTO (10/10)',
+    place: '🏅 CALIFICACIÓN PERFECTA (10/10)',
     badgeColor: 'blue',
     date: 'NauFest 2026',
     title: 'Challenge Internacional #AIforImpact — HP & JA Americas',
     description:
-      'Campeón con calificación perfecta (10/10) otorgada por el jurado evaluador. Estructuré el modelo de viabilidad comercial y arquitectura de IA responsable orientada a eliminar fricciones operativas y mermas financieras en micro y pequeñas empresas.',
+      'Calificación perfecta (10.00/10.00) otorgada por el jurado evaluador. Estructuré el modelo de viabilidad comercial y arquitectura de IA responsable orientada a eliminar fricciones operativas y mermas financieras en micro y pequeñas empresas.',
     tech: 'HP Inc. & Junior Achievement',
-    footerNote: 'Puntaje Perfecto 10/10',
+    footerNote: 'Puntaje Perfecto 10.00/10.00',
   },
   {
     id: 'ibm-quantum',
