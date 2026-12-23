@@ -4,10 +4,10 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 'utp-podcast',
     category: 'Vocería Institucional',
-    badgeMetric: '+500K Vistas',
+    badgeMetric: '24K+ YouTube',
     title: 'Caso de Éxito UTP Central',
     description:
-      'Protagonista invitado del podcast oficial «Siempre Empleable» de la UTP, superando el medio millón de reproducciones orgánicas multicanal compartiendo frameworks de empleabilidad y tecnología.',
+      'Protagonista invitado del podcast oficial «Siempre Empleable» de la UTP: más de 24,000 vistas en formato largo de YouTube (y +500K acumuladas en clips de Shorts y TikTok) compartiendo frameworks de empleabilidad y tecnología.',
     themeColor: 'blue',
   },
   {

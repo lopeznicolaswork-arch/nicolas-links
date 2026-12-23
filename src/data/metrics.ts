@@ -24,9 +24,9 @@ export const metricsData: Metric[] = [
   },
   {
     id: 'reach',
-    value: '+500K',
-    label: 'Alcance Vocería',
-    subtext: 'Caso de Éxito UTP',
+    value: '24K+',
+    label: 'Vistas YouTube',
+    subtext: 'Podcast UTP (+500K en Shorts)',
     accent: 'purple',
   },
 ];

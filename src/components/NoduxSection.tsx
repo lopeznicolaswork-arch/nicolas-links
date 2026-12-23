@@ -88,7 +88,7 @@ export const NoduxSection: React.FC = () => {
           <div
             className={`grid gap-4 ${
               currentTabData.platforms.length === 4
-                ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4'
+                ? 'grid-cols-1 sm:grid-cols-2'
                 : currentTabData.platforms.length === 3
                 ? 'grid-cols-1 md:grid-cols-3'
                 : 'grid-cols-1 md:grid-cols-2'
@@ -97,7 +97,7 @@ export const NoduxSection: React.FC = () => {
             {currentTabData.platforms.map((platform, idx) => (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between space-y-4 hover:border-blue-400 dark:hover:border-slate-600 transition-colors"
+                className="min-w-0 overflow-hidden p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between space-y-4 hover:border-blue-400 dark:hover:border-slate-600 transition-colors"
               >
                 <div className="space-y-2.5">
                   <div className="flex items-center justify-between gap-2">
@@ -135,11 +135,11 @@ export const NoduxSection: React.FC = () => {
                   )}
 
                   {(platform.ctaUrl || platform.subNote) && (
-                    <div className="flex items-center justify-between text-xs pt-1">
+                    <div className="flex flex-col gap-2.5 pt-1">
                       {platform.subNote && (
-                        <span className="text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-1">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                          <span className="truncate">{platform.subNote}</span>
+                        <span className="text-[11px] text-slate-500 dark:text-slate-400 flex items-start gap-1.5 leading-snug min-w-0">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5" />
+                          <span>{platform.subNote}</span>
                         </span>
                       )}
                       {platform.ctaUrl && (
@@ -148,10 +148,10 @@ export const NoduxSection: React.FC = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={() => sounds.playPop()}
-                          className="text-xs font-bold text-blue-600 dark:text-sky-400 hover:underline flex items-center gap-1 ml-auto shrink-0"
+                          className="w-full px-3.5 py-2 rounded-xl bg-blue-600/10 hover:bg-blue-600 text-blue-700 hover:text-white dark:bg-sky-500/10 dark:text-sky-300 dark:hover:bg-blue-600 dark:hover:text-white border border-blue-200 dark:border-sky-500/30 hover:border-blue-600 text-xs font-bold flex items-center justify-center gap-1.5 transition-all active:scale-[0.98]"
                         >
                           <span>{platform.ctaText || 'Abrir sistema'}</span>
-                          <ExternalLink className="w-3 h-3" />
+                          <ExternalLink className="w-3.5 h-3.5 shrink-0" />
                         </a>
                       )}
                     </div>
