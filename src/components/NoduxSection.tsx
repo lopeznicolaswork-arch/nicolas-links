@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
-import { ExternalLink, Briefcase, Database, Layers, FileCheck, CheckCircle2 } from 'lucide-react';
+import { ExternalLink, Briefcase, Database, Layers, FileCheck, CheckCircle2, Trophy } from 'lucide-react';
 import { profileData } from '../data/profile';
 import { noduxTabsData } from '../data/nodux';
 import { sounds } from '../utils/sound';
 
-export const NoduxSection: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'demos' | 'motores' | 'consultoria' | 'operacion'>('demos');
+type NoduxTabId = 'demos' | 'casos' | 'motores' | 'consultoria' | 'operacion';
 
-  const tabs = [
+export const NoduxSection: React.FC = () => {
+  const [activeTab, setActiveTab] = useState<NoduxTabId>('demos');
+
+  const tabs: { id: NoduxTabId; label: string; icon: React.ReactNode }[] = [
     { id: 'demos', label: 'Demos en Vivo (4)', icon: <Layers className="w-3.5 h-3.5" /> },
+    { id: 'casos', label: 'Casos & Hackathons (4)', icon: <Trophy className="w-3.5 h-3.5" /> },
     { id: 'motores', label: '3 Motores Nodux', icon: <Briefcase className="w-3.5 h-3.5" /> },
     { id: 'consultoria', label: 'Preventa & BPMN', icon: <FileCheck className="w-3.5 h-3.5" /> },
     { id: 'operacion', label: 'Infraestructura Privada', icon: <Database className="w-3.5 h-3.5" /> },
@@ -16,7 +19,7 @@ export const NoduxSection: React.FC = () => {
 
   const currentTabData = noduxTabsData.find((t) => t.id === activeTab) || noduxTabsData[0];
 
-  const handleTabChange = (tabId: 'demos' | 'motores' | 'consultoria' | 'operacion') => {
+  const handleTabChange = (tabId: NoduxTabId) => {
     sounds.playPop();
     setActiveTab(tabId);
   };
@@ -70,7 +73,7 @@ export const NoduxSection: React.FC = () => {
               return (
                 <button
                   key={tab.id}
-                  onClick={() => handleTabChange(tab.id as 'demos' | 'motores' | 'consultoria' | 'operacion')}
+                  onClick={() => handleTabChange(tab.id)}
                   className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                     isActive
                       ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30'

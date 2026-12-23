@@ -42,11 +42,11 @@ export const Hero: React.FC = () => {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed font-normal">
-              Founder de <strong className="text-slate-900 dark:text-white font-bold">Nodux</strong>: software operativo y pilotos de IA que tu equipo sí adopta. Especializado en diagnosticar cuellos de botella en operación real, estructurar casos de negocio rentables (ROI/TCO y P&amp;L) y llevar prototipos funcionales a calle sin fricción.
+              Founder de <strong className="text-slate-900 dark:text-white font-bold">Nodux</strong>: software operativo y pilotos de IA que tu equipo sí adopta. Convierto cuellos de botella en operación real en casos de negocio medibles (BPMN, ROI/TCO y P&amp;L) y prototipos navegables en 48–72 h.
             </p>
 
             <p className="text-sm text-slate-600 dark:text-slate-300 font-medium">
-              Ingeniería Industrial en <strong className="text-slate-900 dark:text-white">UTP (7.° ciclo, Tercio Superior)</strong> y Becario 100% Mérito en <strong className="text-slate-900 dark:text-white">Harvard Business Publishing</strong>.
+              Ingeniería Industrial en <strong className="text-slate-900 dark:text-white">UTP (7.° ciclo, Tercio Superior)</strong> · Formación ejecutiva en <strong className="text-slate-900 dark:text-white">Harvard Business Impact</strong>, <strong className="text-slate-900 dark:text-white">Aspire Institute</strong> y <strong className="text-slate-900 dark:text-white">ESALQ/USP (Brasil)</strong>.
             </p>
           </div>
 

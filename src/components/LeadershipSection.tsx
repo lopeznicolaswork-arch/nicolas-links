@@ -1,22 +1,28 @@
 import React from 'react';
-import { BookOpen, Users, Mic2, CheckCircle2 } from 'lucide-react';
+import { BookOpen, Users, Mic2, Award, CheckCircle2 } from 'lucide-react';
 import { leadershipData } from '../data/leadership';
 
 export const LeadershipSection: React.FC = () => {
   const getBadgeIcon = (id: string) => {
     switch (id) {
-      case 'ieee-wie':
-        return <BookOpen className="w-3.5 h-3.5 text-pink-600 dark:text-pink-400" />;
+      case 'ucsur-mentor':
+        return <Award className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />;
+      case 'utp-isc':
+        return <Mic2 className="w-3.5 h-3.5 text-blue-600 dark:text-sky-400" />;
       case 'lead-utp':
         return <Users className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />;
-      case 'coneii-2027':
+      case 'ieee-wie':
       default:
-        return <Mic2 className="w-3.5 h-3.5 text-blue-600 dark:text-sky-400" />;
+        return <BookOpen className="w-3.5 h-3.5 text-pink-600 dark:text-pink-400" />;
     }
   };
 
-  const getBadgeColors = (theme: 'pink' | 'indigo' | 'blue') => {
+  const getBadgeColors = (theme: 'pink' | 'indigo' | 'blue' | 'teal') => {
     switch (theme) {
+      case 'teal':
+        return {
+          badge: 'bg-teal-100 dark:bg-teal-950/80 text-teal-800 dark:text-teal-300 border-teal-200 dark:border-teal-700/60',
+        };
       case 'pink':
         return {
           badge: 'bg-pink-100 dark:bg-pink-950/80 text-pink-800 dark:text-pink-300 border-pink-200 dark:border-pink-700/60',
@@ -39,24 +45,24 @@ export const LeadershipSection: React.FC = () => {
       {/* Header */}
       <div className="space-y-1">
         <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
-          Liderazgo institucional y divulgación
+          Liderazgo, mentoría y divulgación
         </h2>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-          Redacción científica en STEM, mentoría de equipos universitarios y ponencias magistrales en congresos nacionales.
+          Mentoría en hackathons, talleres aplicados de prototipado MVP, simulación ejecutiva y divulgación científica STEM.
         </p>
       </div>
 
-      {/* Grid of 3 Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+      {/* Balanced 2x2 Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {leadershipData.map((item) => {
           const colors = getBadgeColors(item.themeColor);
           return (
             <div
               key={item.id}
-              className="contrast-card p-6 flex flex-col justify-between space-y-4"
+              className="contrast-card p-6 flex flex-col justify-between space-y-4 min-w-0"
             >
               <div className="space-y-3">
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2 flex-wrap">
                   <span
                     className={`px-3 py-1 rounded-full text-[11px] font-bold border flex items-center gap-1.5 ${colors.badge}`}
                   >

@@ -29,7 +29,17 @@ export const Footer: React.FC = () => {
             onClick={() => sounds.playPop()}
             className="hover:text-blue-600 dark:hover:text-sky-400 text-slate-700 dark:text-slate-300 font-semibold transition-colors"
           >
-            Sillón Vivo V4
+            Sillón Vivo V5
+          </a>
+          <span>·</span>
+          <a
+            href={profileData.links.probadorDemo}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => sounds.playPop()}
+            className="hover:text-blue-600 dark:hover:text-sky-400 text-slate-700 dark:text-slate-300 font-semibold transition-colors"
+          >
+            Probador 10 s
           </a>
           <span>·</span>
           <a

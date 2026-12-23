@@ -3,20 +3,29 @@ import { Credential } from '../types';
 export const credentialsData: Credential[] = [
   {
     id: 'harvard',
-    badge: 'BECA 100% MÉRITO · COHORT 07',
-    yearOrLocation: 'Oct 2026',
-    title: 'Harvard Business Publishing',
+    badge: 'COMPLETADO · BECA 100%',
+    yearOrLocation: 'Dic 2026',
+    title: 'Harvard Business Impact × Santander',
     description:
-      'Harvard ManageMentor — Business Impact Cohort 07 (6 módulos completos): Business Case Development, Finance Essentials, Performance Measurement, Customer Focus, Negotiating y Marketing Essentials.',
+      'Certificado final Santander Open Academy: Business for All Program (03 dic 2026) + Harvard ManageMentor Cohort 07 (6 módulos: Business Case, Finance, Performance Measurement, Customer Focus, Negotiating y Marketing).',
     themeColor: 'rose',
   },
   {
-    id: 'aspire',
-    badge: 'ADMITIDO COHORTE 4',
-    yearOrLocation: '2026',
-    title: 'Aspire Leaders Program (Aspire Institute)',
+    id: 'usp-esalq',
+    badge: 'EXTENSIÓN UNIVERSITARIA',
+    yearOrLocation: 'Brasil · Dic 2026',
+    title: 'Universidade de São Paulo — ESALQ/USP',
     description:
-      'Programa global de liderazgo ejecutivo fundado por profesores de Harvard Business School, enfocado en transformación organizacional e impacto operativo.',
+      'Curso de Extensão Universitária (Difusão): «Storytelling que Vende: Como Transformar Produtos em Desejo» (17 dic 2026, Piracicaba, Brasil · Código verificable: GBBM-35ZC-JHC7-UIE6).',
+    themeColor: 'emerald',
+  },
+  {
+    id: 'aspire',
+    badge: 'GRADUADO · 40 HORAS',
+    yearOrLocation: 'Dic 2026',
+    title: 'Aspire Institute — 2026 Aspire Leaders Program',
+    description:
+      'Graduado con 40 h completadas en todos los módulos del programa global fundado por profesores de Harvard Business School (Tarun Khanna & Karim Lakhani): Institutional Voids, AI Factory, Outcomes y Public Narrative.',
     themeColor: 'amber',
   },
   {
@@ -26,7 +35,7 @@ export const credentialsData: Credential[] = [
     title: 'Boston Consulting Group (BCG)',
     description:
       'Strategy Consulting Job Simulation: estructuración de casos estratégicos, modelado de estados de resultados (P&L), rentabilidad comercial y diagnóstico de cuellos de botella.',
-    themeColor: 'emerald',
+    themeColor: 'teal',
   },
   {
     id: 'lss-white-belt',
@@ -45,14 +54,5 @@ export const credentialsData: Credential[] = [
     description:
       'Programa oficial «De cero a Builder»: fundamentos de arquitectura cloud en AWS, despliegue serverless y construcción de prototipos funcionales.',
     themeColor: 'cyan',
-  },
-  {
-    id: 'ucsur-mentor',
-    badge: 'MENTOR OFICIAL',
-    yearOrLocation: 'Nov 2026',
-    title: 'UCSUR — CientíficaHack 2026',
-    description:
-      'Mentor oficial invitado en hackathon interuniversitaria guiando equipos en validación de problema real, arquitectura MVP y pitch ejecutivo.',
-    themeColor: 'teal',
   },
 ];

@@ -19,7 +19,7 @@ export const metricsData: Metric[] = [
     id: 'harvard',
     value: '100%',
     label: 'Beca Harvard',
-    subtext: 'Business Publishing',
+    subtext: 'Business Impact × Santander',
     accent: 'emerald',
   },
   {

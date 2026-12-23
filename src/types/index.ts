@@ -19,6 +19,7 @@ export interface Profile {
   links: {
     noduxWeb: string;
     sillonVivoDemo: string;
+    probadorDemo: string;
     valorizaDemo: string;
     suneduDemo: string;
     kiroDemo: string;
@@ -75,7 +76,7 @@ export interface LeadershipRole {
   bullets: string[];
   footerCategory: string;
   footerStatus: string;
-  themeColor: 'pink' | 'indigo' | 'blue';
+  themeColor: 'pink' | 'indigo' | 'blue' | 'teal';
 }
 
 export interface Credential {
